@@ -11,8 +11,7 @@ from matplotlib.ticker import AutoMinorLocator
 from matplotlib.backends.backend_qtagg import FigureCanvasQTAgg as FigureCanvas
 import matplotlib.patheffects as pe
 
-PATH = 'Dataset'
-PATH = '/media/asem/Workspace/MUFAI - Graduation Project/Dataset/DMD'
+PATH = 'Dataset/DMD'
 
 QSS = '''
     QMainWindow {
